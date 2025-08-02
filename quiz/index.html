@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz HTML e CSS Moderno</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Quiz: HTML e CSS</h1>
+
+    <div class="pergunta-box" id="pergunta1-box">
+      <p class="pergunta">1. Qual tag usamos para inserir uma imagem em HTML?</p>
+      <button id="a1" onclick="vperg1(this, 'a1')">a) &lt;div&gt;</button>
+      <button id="b1" onclick="vperg1(this, 'b1')">b) &lt;link&gt;</button>
+      <button id="c1" onclick="vperg1(this, 'c1')">c) &lt;img&gt;</button>
+      <button id="d1" onclick="vperg1(this, 'd1')">d) &lt;image&gt;</button>
+      <p id="resp1" class="resposta"></p>
+      <button class="limpar" onclick="limpar1()">Resetar pergunta 1</button>
+    </div>
+
+    <div class="pergunta-box" id="pergunta2-box">
+      <p class="pergunta">2. Qual propriedade do CSS altera a cor do texto?</p>
+      <button id="a2" onclick="vperg2(this, 'a2')">a) background</button>
+      <button id="b2" onclick="vperg2(this, 'b2')">b) color</button>
+      <button id="c2" onclick="vperg2(this, 'c2')">c) font</button>
+      <button id="d2" onclick="vperg2(this, 'd2')">d) text-color</button>
+      <p id="resp2" class="resposta"></p>
+      <button class="limpar" onclick="limpar2()">Resetar pergunta 2</button>
+    </div>
+
+    <div class="pergunta-box" id="pergunta3-box">
+      <p class="pergunta">3. Qual das opções representa uma maneira correta de aplicar uma classe em CSS?</p>
+      <button id="a3" onclick="vperg3(this, 'a3')">a) .classe { cor: azul; }</button>
+      <button id="b3" onclick="vperg3(this, 'b3')">b) #classe ( color = blue )</button>
+      <button id="c3" onclick="vperg3(this, 'c3')">c) class: nome { color = blue }</button>
+      <button id="d3" onclick="vperg3(this, 'd3')">d) &lt;style class="classe"&gt;</button>
+      <p id="resp3" class="resposta"></p>
+      <button class="limpar" onclick="limpar3()">Resetar pergunta 3</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="resultado-container">
+      <p><strong>Acertos:</strong> <span id="acertos">0</span></p>
+      <p><strong>Erros:</strong> <span id="erros">0</span></p>
+      <button id="resetarTudo">Resetar Tudo</button>
+    </div>
+  </footer>
+</body>
+</html>
